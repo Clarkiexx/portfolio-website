@@ -14,7 +14,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A web-based application developed to demonstrate core concepts of system design and functionality.",
     category: "web",
-    image: "/projects/1.png",
+    image: "/projects/1.jpg",
   },
   {
     title: "React UI Project",
