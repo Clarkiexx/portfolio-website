@@ -2,6 +2,8 @@
 
 This is my personal portfolio built using Next.js.
 
+**Repository:** [github.com/Clarkiexx/portfolio-website](https://github.com/Clarkiexx/portfolio-website)
+
 ## Features
 
 - Responsive design
